@@ -1,0 +1,3 @@
+git remote add origin https://github.com/mijael-006/construccion_pruebas.git
+git branch -M main
+git push -u origin main

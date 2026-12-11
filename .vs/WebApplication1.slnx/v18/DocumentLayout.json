@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|c:\\users\\sistemas\\source\\repos\\webapplication1\\testproject1\\reservaservicemocktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\reservaservicemocktests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|c:\\users\\sistemas\\source\\repos\\webapplication1\\testproject1\\reservaservicefaketests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\reservaservicefaketests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|c:\\users\\sistemas\\source\\repos\\webapplication1\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050DE305-4F93-4311-B014-03C821282A24}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C8D15-FFE5-4CD5-A974-5DBD7ADD519D}|WebApplication1\\WebApplication1.csproj|c:\\users\\sistemas\\source\\repos\\webapplication1\\webapplication1\\webapplication1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{AF7C8D15-FFE5-4CD5-A974-5DBD7ADD519D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\webapplication1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7C8D15-FFE5-4CD5-A974-5DBD7ADD519D}|WebApplication1\\WebApplication1.csproj|c:\\users\\sistemas\\source\\repos\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF7C8D15-FFE5-4CD5-A974-5DBD7ADD519D}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 258,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservaServiceFakeTests.cs",
+              "DocumentMoniker": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\ReservaServiceFakeTests.cs",
+              "RelativeDocumentMoniker": "TestProject1\\ReservaServiceFakeTests.cs",
+              "ToolTip": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\ReservaServiceFakeTests.cs",
+              "RelativeToolTip": "TestProject1\\ReservaServiceFakeTests.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T17:20:46.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReservaServiceMockTests.cs",
+              "DocumentMoniker": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\ReservaServiceMockTests.cs",
+              "RelativeDocumentMoniker": "TestProject1\\ReservaServiceMockTests.cs",
+              "ToolTip": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\ReservaServiceMockTests.cs",
+              "RelativeToolTip": "TestProject1\\ReservaServiceMockTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T17:19:53.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "TestProject1\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T17:19:22.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApplication1.http",
+              "DocumentMoniker": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\WebApplication1\\WebApplication1.http",
+              "RelativeDocumentMoniker": "WebApplication1\\WebApplication1.http",
+              "ToolTip": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\WebApplication1\\WebApplication1.http",
+              "RelativeToolTip": "WebApplication1\\WebApplication1.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-11-20T17:17:02.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\SISTEMAS\\source\\repos\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T17:16:49.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
